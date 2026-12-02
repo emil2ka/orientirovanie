@@ -10,7 +10,7 @@ import { buildCompass } from './world/compass.js'
 import { buildTheatre } from './world/theatre.js'
 import { buildNBK } from './world/nbk.js'
 import { buildMosque } from './world/mosque.js'
-import { buildMega } from './world/mega.js'
+import { buildHilton } from './world/hilton.js'
 import { buildNature } from './world/nature.js'
 import { buildLandscape, LM_DIST, LM_BEARING, LM_SCALE, GROUND_Y } from './world/landscape.js'
 import { buildWatch, buildPylonLine, buildSunMarker, makeWedge, makeRay } from './world/tools.js'
@@ -39,7 +39,7 @@ async function boot() {
   scene.add(compass.group)
 
   // ── ориентиры ───────────────────────────────────────────────────────────
-  const builders = { N: buildTheatre, E: buildNBK, S: buildMosque, W: buildMega }
+  const builders = { N: buildTheatre, E: buildNBK, S: buildMosque, W: buildHilton }
   const lm = {}
   const haloMat = () => new THREE.MeshBasicMaterial({ color: 0xffd36b, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide })
   for (const id of ['N', 'E', 'S', 'W']) {

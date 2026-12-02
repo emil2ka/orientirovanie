@@ -4,8 +4,8 @@ import { mkCanvas, canvasTex, noise, fbm, rng, rad, brg, std, phys, shade } from
 
 export const GROUND_Y = -1.0
 export const LM_SCALE = 1.4
-// Расстояния от точки стояния до ориентиров: пропорциональны реальным (Нацбанк ≈ 0,3 км, Mega ≈ 0,8 км, театр ≈ 0,9 км, мечеть ≈ 2,1 км)
-export const LM_DIST = { N: 38, E: 27, S: 60, W: 36 }
+// Расстояния от точки стояния до ориентиров: пропорциональны реальным (Нацбанк ≈ 0,3 км, Hilton ≈ 0,55 км, театр ≈ 0,9 км, мечеть ≈ 2,1 км)
+export const LM_DIST = { N: 38, E: 27, S: 60, W: 32 }
 export const LM_BEARING = { N: 0, E: 90, S: 180, W: 270 }
 export const NATURE_R = 27
 export const NATURE_BEARINGS = [45, 135, 225, 315]

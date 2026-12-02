@@ -25,13 +25,13 @@ export function createInspect(c) {
   const centerFor = id => {
     if (id === 'compass') return vec(0, 0.7, 0)
     if (LMDATA[id]) {
-      const h = { N: 1.4, E: 3.0, S: 2.4, W: 1.4 }[id]
+      const h = { N: 1.4, E: 3.0, S: 2.4, W: 2.3 }[id]
       return lm[id].pos.clone().setY(GROUND_Y + h)
     }
     const sp = nature.spots[id]
     return sp.group.position.clone().setY(GROUND_Y + 1.15)
   }
-  const distFor = id => (id === 'compass' ? 6.6 : LMDATA[id] ? { N: 17, E: 22, S: 24, W: 18 }[id] : id === 'trees' ? 8.8 : 7.2)
+  const distFor = id => (id === 'compass' ? 6.6 : LMDATA[id] ? { N: 17, E: 22, S: 24, W: 21 }[id] : id === 'trees' ? 8.8 : 7.2)
 
   const setOrbitCam = (dur = 1.3) => {
     const o = S.orbit
