@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>Жергілікті жерде картасыз бағдарлау</title>
+  <script type="module" crossorigin src="./assets/index-Ci9U_Kxd.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B-VIrvAq.css">
+</head>
+<body>
+  <canvas id="gl"></canvas>
+  <svg id="lines"><defs><marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10L2.6 5z" fill="#ffd36b"/></marker><marker id="ah-ok" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10L2.6 5z" fill="#9fe08a"/></marker></defs></svg>
+  <div id="labels"></div>
+
+  <div id="top">
+    <div class="plaque">ӘСКЕРИ ТОПОГРАФИЯ</div>
+    <div class="ptitle">Жергілікті жерде картасыз бағдарлау</div>
+    <div class="line"></div>
+    <div class="btns">
+      <button class="ico" id="b-timer" title="Таймер (T)">⏱</button>
+      <button class="ico" id="b-full" title="Толық экран (F)">⛶</button>
+      <button class="ico" id="b-help" title="Көмек (?)">?</button>
+    </div>
+  </div>
+
+  <aside id="panel" class="hide">
+    <button class="tgl" id="p-tgl" aria-label="Мәтінді жию">▾</button>
+    <div class="kick" id="p-kick"></div>
+    <h2 id="p-title"></h2>
+    <div class="sub" id="p-sub"></div>
+    <div class="body" id="p-body"></div>
+    <div class="ctl" id="p-ctl"></div>
+    <div class="nav">
+      <button class="btn ghost sm" id="p-prev">←</button>
+      <div class="dots" id="p-dots"></div>
+      <button class="btn sm" id="p-next">Әрі қарай →</button>
+    </div>
+    <div class="tip">Нысандарды басып, жақыннан қарауға және айналдыруға болады</div>
+  </aside>
+
+  <aside id="inspect" class="hide">
+    <div class="kick" id="i-kick">Жақыннан қарау</div>
+    <h2 id="i-title"></h2>
+    <div class="body" id="i-body"></div>
+    <div class="ctl" id="i-ctl"></div>
+    <div class="nav"><button class="btn" id="i-back">← Сабаққа оралу</button></div>
+  </aside>
+
+  <nav id="rail"></nav>
+  <div id="hint"></div>
+  <div id="timer">00:00</div>
+
+  <div id="intro">
+    <div class="card">
+      <div class="k">Әскери топография · § 1 · БӘТД</div>
+      <h1>Жергілікті жерде картасыз бағдарлау</h1>
+      <p class="tl">Компас, аспан денелері және жергілікті заттардың белгілері — Астанадағы Экспо төңірегінде.</p>
+      <div class="go"><button class="btn" id="go">Бастау →</button><span>Space · → · ←</span></div>
+    </div>
+  </div>
+
+  <div id="help">
+    <div class="card">
+      <div><kbd>→</kbd> <kbd>Space</kbd> келесі қадам</div>
+      <div><kbd>←</kbd> артқа</div>
+      <div><kbd>1</kbd>…<kbd>7</kbd> тарау</div>
+      <div><kbd>B</kbd> қара экран</div>
+      <div><kbd>H</kbd> мәтінді жасыру</div>
+      <div><kbd>T</kbd> сабақ таймері</div>
+      <div><kbd>F</kbd> толық экран</div>
+    </div>
+  </div>
+  <div id="black"></div>
+
+  <div id="loader">
+    <div class="t">Жергілікті жерде бағдарлау</div>
+    <div class="bar"><i></i></div>
+    <div class="s">компас пен бағдарлар жүктелуде…</div>
+  </div>
+
+</body>
+</html>
