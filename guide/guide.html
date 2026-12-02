@@ -1,0 +1,227 @@
+<!doctype html><html lang="kk"><head><meta charset="utf-8"><title>Нұсқаулық · Инструкция</title>
+<style>
+@font-face{font-family:'Golos Text';font-weight:400 900;src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/golos-text-cyrillic-wght-normal.woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Golos Text';font-weight:400 900;src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/golos-text-cyrillic-ext-wght-normal.woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Golos Text';font-weight:400 900;src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/golos-text-latin-wght-normal.woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'Cormorant Garamond';font-weight:600;src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/cormorant-garamond-cyrillic-600-normal.woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'Cormorant Garamond';font-weight:600;src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/cormorant-garamond-cyrillic-ext-600-normal.woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'Cormorant Garamond';font-weight:600;src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/cormorant-garamond-latin-600-normal.woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:'PT Mono';src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/pt-mono-cyrillic-400-normal.woff2');unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:'PT Mono';src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/pt-mono-cyrillic-ext-400-normal.woff2');unicode-range:U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F}
+@font-face{font-family:'PT Mono';src:url('file:///Users/emil2ka/Desktop/projects/orientirovanie/site/src/fonts/pt-mono-latin-400-normal.woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+20AC,U+2122,U+2212}
+@page{size:A4 landscape;margin:9mm 10mm 12mm;@bottom-center{content:counter(page);font-family:'PT Mono';font-size:8pt;color:#5b6a36}}
+:root{--paper:#f6f2cf;--navy:#16213a;--olive:#5b6a36;--olive-l:#a9bd78;--ink:#1b2233;--red:#8a2f2a;--orange:#d9742a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Golos Text',sans-serif;color:var(--ink);font-size:9.3pt;line-height:1.42;background:#fff}
+.page{break-after:page}
+.cover{min-height:186mm;background:var(--paper);border:1.2mm solid var(--navy);border-radius:3mm;padding:16mm 18mm;position:relative;overflow:hidden}
+.cover:before{content:'';position:absolute;left:0;top:0;bottom:0;width:13mm;background:repeating-linear-gradient(180deg,rgba(169,189,120,.55) 0 9mm,rgba(169,189,120,.25) 9mm 18mm)}
+.cover .k{font-family:'PT Mono';letter-spacing:.2em;color:var(--olive);font-size:9pt;text-transform:uppercase;margin-left:10mm}
+.cover h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:38pt;line-height:1;margin:5mm 0 2mm 10mm;color:var(--navy)}
+.cover h2{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:22pt;margin-left:10mm;color:var(--olive);font-style:italic}
+.cover .url{margin:8mm 0 6mm 10mm;font-family:'PT Mono';font-size:12pt;background:var(--navy);color:#f1ecc2;display:inline-block;padding:2.5mm 5mm;border-radius:2mm}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8mm;margin-left:10mm}
+.box{background:rgba(255,255,255,.55);border:.3mm solid rgba(22,33,58,.35);border-radius:2mm;padding:4mm 5mm}
+.box h3{font-size:10.5pt;color:var(--navy);margin-bottom:2mm;font-weight:700}
+table.kt{width:100%;border-collapse:collapse}
+table.kt td{padding:1.1mm 1.5mm;border-bottom:.2mm solid rgba(22,33,58,.2);vertical-align:top;font-size:8.6pt}
+table.kt td:first-child{font-family:'PT Mono';font-weight:700;color:var(--navy);white-space:nowrap;width:24%}
+.small{font-size:8.6pt}.small li{margin-left:4mm;margin-bottom:1mm}
+.ch{background:var(--navy);color:#f1ecc2;padding:2.6mm 5mm;border-radius:2mm;margin:0 0 3mm;display:flex;justify-content:space-between;align-items:center;break-after:avoid}
+.ch b{font-size:11pt}.ch span{font-family:'PT Mono';font-size:8.5pt;color:var(--olive-l)}
+.card{display:grid;grid-template-columns:30mm 54mm 1fr 1fr;gap:0;border:.3mm solid rgba(22,33,58,.45);border-radius:2mm;margin-bottom:3mm;break-inside:avoid;background:#fffdf0;overflow:hidden}
+.card>div{padding:2.6mm 3.2mm;border-right:.2mm solid rgba(22,33,58,.2)}
+.card>div:last-child{border-right:0}
+.num{background:var(--paper)}
+.num .n{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:28pt;line-height:1;color:var(--navy)}
+.num .h{font-family:'PT Mono';font-size:8pt;color:var(--olive);margin-top:1mm}
+.num .t{font-weight:700;font-size:8.6pt;margin-top:2mm;color:var(--navy)}
+.num .tr{font-size:8pt;color:#4d5566;margin-top:.6mm}
+.do ul{list-style:none}.do li{margin-bottom:1.6mm;padding-left:4mm;position:relative}
+.do li:before{content:'';position:absolute;left:0;top:1.6mm;width:1.6mm;height:1.6mm;background:var(--orange);transform:rotate(45deg)}
+.do .kk{font-weight:600}.do .ru{color:#4d5566;font-size:8.2pt}
+.lab{font-family:'PT Mono';font-size:7.4pt;letter-spacing:.1em;text-transform:uppercase;color:var(--olive);margin-bottom:1mm}
+.say.kk{background:#f3f7e4}.say.ru{background:#f1f3f8}
+.say p{font-size:9.4pt}
+.foot{margin-top:2mm;font-size:8pt;color:#4d5566;text-align:right}
+.tips li{margin-bottom:1.2mm}
+</style></head><body><div class="page"><div class="cover">
+<div class="k">Әскери топография · § 1 · БӘТД &nbsp;/&nbsp; Военная топография · § 1 · НВТП</div>
+<h1>Нұсқаулық</h1><h2>Инструкция: что нажимать и что говорить</h2>
+<div class="url">https://emil2ka.github.io/orientirovanie/</div>
+<div class="cols">
+<div class="box"><h3>Бастау алдында · Перед уроком</h3><ul class="small">
+<li>Сайтты ашыңыз, <b>F</b> — толық экран. · Откройте сайт, <b>F</b> — полный экран.</li>
+<li>Интернет жоқ болса — <b>«Жергілікті жерде картасыз бағдарлау.html»</b> файлын екі рет басыңыз. · Нет интернета — откройте файл <b>«Жергілікті жерде картасыз бағдарлау.html»</b> двойным кликом.</li>
+<li>Баяу болса — мекенжайға <b>?q=2</b> қосыңыз (<b>?q=3</b> — ең жеңіл режим). · Тормозит — добавьте <b>?q=2</b> к адресу (<b>?q=3</b> — самый лёгкий режим).</li>
+<li>Қадамға тікелей өту: мекенжай соңына <b>#11</b> (қадам нөмірі). · Прямой переход к шагу: <b>#11</b> в конце адреса (номер шага).</li>
+</ul></div>
+<div class="box"><h3>Сайт қалай жұмыс істейді · Как устроен сайт</h3><ul class="small">
+<li>7 тарау, 27 қадам; әр қадамда сол жақта мәтін мен батырмалар. · 7 глав, 27 шагов; слева в каждой карточке текст и кнопки.</li>
+<li>Көрсеткілер мен жазулар — не екенін атап тұр. · Стрелки и подписи на сцене называют каждую деталь.</li>
+<li>Кез келген нысанды басуға болады — «Сабаққа оралу» немесе Esc қайтарады. · На любой предмет можно нажать — «Сабаққа оралу» или Esc вернёт к уроку.</li>
+<li>Төменгі жолақ — тарауларға өту. · Нижняя полоса — переходы по главам.</li>
+</ul></div>
+</div></div></div><div class="page"><div class="cover" style="min-height:0;padding:10mm 18mm 8mm"><div class="k">Көмекші · Шпаргалка</div>
+<div class="cols" style="margin-top:6mm">
+<div class="box"><h3>Пернелер мен тінтуір · Клавиши и мышь</h3><table class="kt">
+<tr><td>→ · Space</td><td>келесі қадам<br><span style="color:#4d5566">следующий шаг</span></td></tr><tr><td>←</td><td>артқа<br><span style="color:#4d5566">назад</span></td></tr><tr><td>1 … 7</td><td>тарауға өту<br><span style="color:#4d5566">перейти к главе</span></td></tr><tr><td>B</td><td>қара экран<br><span style="color:#4d5566">чёрный экран</span></td></tr><tr><td>H</td><td>мәтінді жасыру/көрсету<br><span style="color:#4d5566">скрыть/показать текст</span></td></tr><tr><td>T</td><td>сабақ таймері<br><span style="color:#4d5566">таймер урока</span></td></tr><tr><td>F</td><td>толық экран<br><span style="color:#4d5566">полный экран</span></td></tr><tr><td>Esc</td><td>жақыннан қараудан шығу<br><span style="color:#4d5566">выйти из режима «поближе»</span></td></tr><tr><td>Тінтуір / Мышь</td><td>нысанды басу → жақыннан қарау; сүйреу → айналдыру; дөңгелек → жақындату<br><span style="color:#4d5566">клик по предмету → смотреть поближе; тянуть → вращать; колесо → приближать</span></td></tr>
+</table></div>
+<div>
+<div class="box"><h3>Қысқаша жоспар · Краткий план (≈ 45 мин)</h3><table class="kt">
+<tr><td>1</td><td>Бағдарлау және бағдарлар<br><span style="color:#4d5566">Ориентирование и ориентиры · ≈ 7 мин / мин</span></td></tr><tr><td>2</td><td>Адрианов компасы<br><span style="color:#4d5566">Компас Адрианова · ≈ 9 мин / мин</span></td></tr><tr><td>3</td><td>Күн және сағат<br><span style="color:#4d5566">Солнце и часы · ≈ 6 мин / мин</span></td></tr><tr><td>4</td><td>Темірқазық және Ай<br><span style="color:#4d5566">Полярная звезда и Луна · ≈ 6 мин / мин</span></td></tr><tr><td>5</td><td>Жергілікті заттардың белгілері<br><span style="color:#4d5566">Признаки местных предметов · ≈ 8 мин / мин</span></td></tr><tr><td>6</td><td>Өз орнын баяндау<br><span style="color:#4d5566">Доклад о местонахождении · ≈ 5 мин / мин</span></td></tr><tr><td>7</td><td>Өзіңді тексер<br><span style="color:#4d5566">Проверь себя · ≈ 4 мин / мин</span></td></tr>
+</table></div>
+<div class="box" style="margin-top:4mm"><h3>Оқушыларды қосыңыз · Когда подключать учеников</h3><ul class="small">
+<li>11-қадам: компасты өздері бұрайды. · Шаг 11: сами вертят компас.</li>
+<li>12-, 13-, 15-қадамдар: жүгірткіні оқушы жылжытады. · Шаги 12, 13, 15: ползунок двигает ученик.</li>
+<li>20–23-қадамдар: «оңтүстік қайсы?» дауыс беру. · Шаги 20–23: «где юг?» — голосование.</li>
+<li>26-қадам: баяндаманы бірге құрастыру. · Шаг 26: вместе собираем доклад.</li>
+<li>27-қадам: тест, соңында талқылау. · Шаг 27: тест и обсуждение.</li>
+</ul></div>
+</div></div></div></div><div class="ch"><b>Бастау · Старт</b><span>0</span></div><div class="card">
+<div class="num"><div class="n">★</div><div class="h">старт</div><div class="t">Бастапқы экран</div><div class="tr">Стартовый экран</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">F — толық экран</div><div class="ru">F — полный экран</div></li><li><div class="kk">«Бастау →» немесе Space</div><div class="ru">«Бастау →» или Space</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Армандас достар, сәлеметсіздер ме! Бүгінгі тақырыбымыз — жергілікті жерде картасыз бағдарлау. Экраннан Астанадағы Экспо төңірегін көріп тұрсыздар: ортада — компас, төрт жағында — төрт бағдар.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Здравствуйте! Тема сегодня — ориентирование на местности без карты. На экране район Экспо в Астане: в центре компас, по четырём сторонам — четыре ориентира.</p></div>
+</div><div class="ch"><b>1-тарау · Бағдарлау және бағдарлар</b><span>Глава 1 · Ориентирование и ориентиры</span></div><div class="card">
+<div class="num"><div class="n">1</div><div class="h">#1</div><div class="t">Жергілікті жерде бағдарлау</div><div class="tr">Что такое ориентирование</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Анықтаманы оқып, → басыңыз</div><div class="ru">Прочитать определение, нажать →</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Жергілікті жерде бағдарлау дегеніміз — өз орнымызды горизонт тараптары мен бағдарларға қатысты анықтау, қажетті бағытты табу және оны жолда ұстап тұру. Ал ұрыс жағдайында — өз әскеріміз бен қарсыластың орнына қатысты.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Ориентирование — это определение своего места относительно сторон горизонта и ориентиров, умение найти нужное направление и выдержать его в пути, а в бою ещё и относительно своих войск и противника.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">2</div><div class="h">#2</div><div class="t">Негізгі тәсілдер</div><div class="tr">Основные способы</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Камера аймақты жоғарыдан көрсетеді</div><div class="ru">Камера показывает район сверху</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Бағдарлаудың үш негізгі тәсілі бар: карта бойынша, навигациялық аппаратура арқылы және компас пен топографиялық карта бойынша. Біз бүгін картасыз бағдарлауды үйренеміз: компас, аспан денелері және жергілікті белгілер арқылы.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Три основных способа: по карте, с помощью навигационной аппаратуры и по компасу с топографической картой. Сегодня разбираем способы без карты: компас, небесные светила и местные признаки.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">3</div><div class="h">#3</div><div class="t">Бағдар деген не</div><div class="tr">Что такое ориентир</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Алтын сақиналар төрт бағдарды көрсетеді</div><div class="ru">Золотые кольца подсвечивают 4 ориентира</div></li><li><div class="kk">Кез келген ғимаратты басуға болады</div><div class="ru">Любое здание можно нажать и рассмотреть</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Бағдар — жергілікті жердің басқа заттарынан пішіні мен түсі жағынан күрт ерекшеленетін зат. Мына төрт ғимарат бір-біріне мүлде ұқсамайды, сондықтан олар жақсы бағдар болады.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Ориентир — предмет, резко отличающийся от других формой и окраской. Эти четыре здания совсем не похожи друг на друга, поэтому они хорошие ориентиры.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">4</div><div class="h">#4</div><div class="t">Солтүстік · «Астана Балет» театры</div><div class="tr">Север · театр «Астана Балет»</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілерді оқыңыз: колоннада, жалюзи-шатыр, шыны көлем</div><div class="ru">Прочитать выноски: колоннада, крыша-жалюзи, стеклянный объём</div></li><li><div class="kk">Қаласаңыз — ғимаратты басып айналдырыңыз</div><div class="ru">При желании нажать на здание и покрутить</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Солтүстікте — «Астана Балет» театры. Пішіні — жұқа ақ бағаналармен қоршалған шыны көлем, үстінде жалюзи-шатыр. Түсі ақ. Картада азимуты шамамен 6°, қашықтығы шамамен 900 метр.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>На севере — театр «Астана Балет»: стеклянный объём в рамке белых колонн, сверху крыша-жалюзи. По карте азимут около 6°, расстояние около 900 м.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">5</div><div class="h">#5</div><div class="t">Шығыс · Қазақстан Ұлттық Банкі</div><div class="tr">Восток · Национальный банк</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілер: көк шыны мұнара, ақ ламельді қанаттар, кіреберіс</div><div class="ru">Выноски: синяя башня, крылья в ламелях, вход</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Шығыста — Қазақстан Ұлттық Банкінің ғимараты. Ортасында көк шыны мұнара, екі жағынан баспалдақ тәрізді төмендейтін ақ ламельді қанаттар. Ең биік ғимарат, сондықтан алыстан көрінеді. Азимуты шамамен 82°, қашықтығы 300 метр.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>На востоке — здание Национального банка: синяя стеклянная башня и ступенчатые крылья в светлых ламелях. Самое высокое — видно издалека. Азимут около 82°, расстояние около 300 м.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">6</div><div class="h">#6</div><div class="t">Оңтүстік · Нұрсұлтан мешіті</div><div class="tr">Юг · мечеть «Нурсултан»</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілер: күмбез, минарет, аркалы галерея</div><div class="ru">Выноски: купол, минарет, галерея</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Оңтүстікте — Нұрсұлтан мешіті. Көгілдір күмбездер мен төрт жіңішке минарет. Минареттері шақырымнан көрінеді. Азимуты шамамен 197°, қашықтығы 2 100 метр — ең алыс бағдар.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>На юге — мечеть «Нурсултан»: голубые купола и четыре тонких минарета, видны за километры. Азимут около 197°, расстояние около 2 100 м — самый дальний ориентир.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">7</div><div class="h">#7</div><div class="t">Батыс · Mega Silk Way</div><div class="tr">Запад · Mega Silk Way</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілер: шыны арка, ақ «ағаш» бағана, алтын жақтау</div><div class="ru">Выноски: стеклянная арка, белые «деревья», золотые рамы</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Батыста — Mega Silk Way сауда орталығы. Үлкен шыны арка мен ақ «ағаш» тәрізді бағаналар — мұндай пішін төңіректе жалғыз. Азимуты шамамен 256°, қашықтығы 800 метр.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>На западе — торговый центр Mega Silk Way: большая стеклянная арка и белые колонны-«деревья» — такой формы вокруг больше нет. Азимут около 256°, расстояние около 800 м.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">8</div><div class="h">#8</div><div class="t">Картасыз тараптарды қалай табамыз</div><div class="tr">Как найти стороны без карты</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Үш жолды көрсетіңіз → келесі тарау</div><div class="ru">Показать три способа → следующая глава</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Картасыз горизонт тараптарын үш жолмен табамыз: магнит компасымен, аспан денелерімен және жергілікті заттардың белгілерімен. Бірінші — компас.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Без карты стороны горизонта находим тремя способами: по магнитному компасу, небесным светилам и признакам местных предметов. Начнём с компаса.</p></div>
+</div><div class="ch"><b>2-тарау · Адрианов компасы</b><span>Глава 2 · Компас Адрианова</span></div><div class="card">
+<div class="num"><div class="n">9</div><div class="h">#9</div><div class="t">Адрианов компасы</div><div class="tr">Компас Адрианова</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Компас бөлшектерін басыңыз: мушка, тілше, тежегіш, лимб</div><div class="ru">Нажимать на части: мушка, стрелка, тормоз, лимб</div></li><li><div class="kk">Немесе «Айналдырып, жақыннан қарау» — компасты айналдыру</div><div class="ru">Или «Айналдырып, жақыннан қарау» — покрутить компас</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Әскерде көбіне Адрианов компасы қолданылады. Мұнда мушка — алдыңғы көздеуіш, қақпақтағы көздеу ойығы — артқы көздеуіш, магнит тілшесі, тежегіш және лимб бар. Көрсеткілер әр бөлшекті атап тұр.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>В армии чаще всего используют компас Адрианова: мушка — передний прицел, прорезь на крышке — задний, магнитная стрелка, тормоз и лимб. Стрелки на экране подписывают каждую деталь.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">10</div><div class="h">#10</div><div class="t">Лимб: екі шкала</div><div class="tr">Лимб: две шкалы</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">«Градус» және «Бұрышөлшегіш» батырмаларын кезекпен басыңыз</div><div class="ru">По очереди нажать «Градус» и «Бұрышөлшегіш»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Лимбте екі шкала бар. Ішкі шкала — градус: бөлік құны 3°, жазулар 15-тен кейін, сағат тілімен 0-ден 360°-қа дейін. Сыртқы шкала — бұрышөлшегіш: бөлік құны 0-50, жазулар 5-00 арқылы, сағат тіліне қарсы.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>На лимбе две шкалы. Внутренняя — градусы: цена деления 3°, подписи через 15, по часовой от 0 до 360°. Внешняя — угломер: цена деления 0-50, подписи через 5-00, против часовой.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">11</div><div class="h">#11</div><div class="t">Компаспен солтүстікті табамыз</div><div class="tr">Находим север по компасу</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">1-батырма → 2-батырма</div><div class="ru">Кнопка 1 → кнопка 2</div></li><li><div class="kk">Компасты тінтуірмен (саусақпен) сүйреп бұрыңыз: көк ұшы 0°-қа келсін</div><div class="ru">Перетащить компас мышью (пальцем): синий конец стрелки на 0°</div></li><li><div class="kk">3-батырма — көздеу сызығы театрға барады</div><div class="ru">Кнопка 3 — линия визирования идёт на театр</div></li><li><div class="kk">«Көрсету» — автоматты, «Қайта» — басынан</div><div class="ru">«Көрсету» — автопоказ, «Қайта» — заново</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Үш әрекет. Біріншіден, мушканы нөлдік бөлікке қойып, компасты көлденең ұстаймыз. Екіншіден, тежегішті босатып, компасты тілшенің солтүстік ұшы нөлге келгенше бұрамыз. Үшіншіден, көздеу ойығы мен мушка арқылы алыстағы бағдарды белгілейміз — ол солтүстікті көрсетеді. Мұнда оқушыны шақырып, компасты өзі бұрғызыңыз.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Три действия. Первое: мушку на ноль, компас горизонтально. Второе: отпускаем тормоз и поворачиваем компас, пока северный конец стрелки не совпадёт с нулём. Третье: не двигая компас, визируем через прорезь и мушку на дальний ориентир — он укажет север. Здесь удобно вызвать ученика к экрану.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">12</div><div class="h">#12</div><div class="t">Металл және электр желілері</div><div class="tr">Металл и линии электропередач</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Жүгірткіні 0-ден 60 м-ге дейін жылжытыңыз</div><div class="ru">Двигать ползунок от 0 до 60 м</div></li><li><div class="kk">40 м-ден кейін «жұмыс істеуге болады» жасыл болады</div><div class="ru">После 40 м надпись становится зелёной</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Күшті электрмагнит өрісі немесе металл зат тілшені дұрыс қалпынан ауытқытады. Тірекке жақын тілше 60°-тан астам ауытқиды. Сондықтан ЭБЖ-ден, темір жолдан, жауынгерлік машиналардан және ірі металл заттардан 40–50 метр ұзап кету керек.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Сильное электромагнитное поле и металл отклоняют стрелку: рядом с опорой она уходит более чем на 60°. Поэтому от ЛЭП, железной дороги, боевых машин и крупных металлических предметов отходят на 40–50 м.</p></div>
+</div><div class="ch"><b>3-тарау · Күн және сағат</b><span>Глава 3 · Солнце и часы</span></div><div class="card">
+<div class="num"><div class="n">13</div><div class="h">#13</div><div class="t">Күн — күндіз</div><div class="tr">Солнце днём</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Уақыт жүгірткісін 7:00 → 19:00 жылжытыңыз</div><div class="ru">Двигать ползунок времени 7:00 → 19:00</div></li><li><div class="kk">Немесе «Күн бойы көрсету»</div><div class="ru">Или «Күн бойы көрсету»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Компас болмаса — аспан денелері. Күндіз Күн бойынша: солтүстік жарты шарда шамамен сағат 7-де Күн шығыста, 13-те оңтүстікте, 19-да батыста болады. Лимбтегі сары белгі мен сәуле Күннің бағытын көрсетіп тұр.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Нет компаса — ориентируемся по небесным светилам. Днём — по Солнцу: в северном полушарии примерно в 7:00 оно на востоке, в 13:00 на юге, в 19:00 на западе. Жёлтая метка и луч на лимбе показывают направление на Солнце.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">14</div><div class="h">#14</div><div class="t">Сағатына он бес градус</div><div class="tr">Пятнадцать градусов в час</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">«Бұрышты көрсету» батырмасын басыңыз</div><div class="ru">Нажать «Бұрышты көрсету»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Күн аспанда сағатына шамамен 15° жылжиды. Сағат 10-да түске дейін 3 сағат қалды: 15 × 3 = 45°. Демек Күн оңтүстікке 45° жетпеген, ол оңтүстік-шығыста. Күн бағытынан оңға 45° бұрыш салып, оңтүстікті табамыз.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Солнце смещается примерно на 15° в час. В 10 утра до полудня три часа: 15 × 3 = 45°. Значит, Солнце не дошло до юга на 45° и стоит на юго-востоке. Отложив от него вправо 45°, находим юг.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">15</div><div class="h">#15</div><div class="t">Күн және сағат</div><div class="tr">Солнце и часы</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Уақыт жүгірткісін жылжытыңыз (мысалы 10:00, 16:00)</div><div class="ru">Двигать время (например 10:00 и 16:00)</div></li><li><div class="kk">Жасыл сызық — оңтүстік; 13:00-ге дейін сол, одан кейін оң бұрыш</div><div class="ru">Зелёная линия — юг; до 13:00 левый угол, после — правый</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Сағатты көлденең қойып, сағат тілін Күнге бағыттаймыз. Сағат тілі мен 1 цифры (13:00) арасындағы бұрышты ойша тең екіге бөлеміз — жасыл сызық оңтүстікті көрсетеді. 13:00-ге дейін тек сол жақ бұрышты, одан кейін тек оң жақ бұрышты бөлеміз.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Кладём часы горизонтально, часовую стрелку направляем на Солнце. Угол между часовой стрелкой и цифрой 1 (13:00) делим пополам — зелёная линия покажет юг. До 13:00 делим левый угол, после — правый.</p></div>
+</div><div class="ch"><b>4-тарау · Темірқазық және Ай</b><span>Глава 4 · Полярная звезда и Луна</span></div><div class="card">
+<div class="num"><div class="n">16</div><div class="h">#16</div><div class="t">Түнде — Темірқазық</div><div class="tr">Ночью — Полярная звезда</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Түн түседі, жұлдыздар айналады</div><div class="ru">Наступает ночь, звёзды вращаются</div></li><li><div class="kk">Темірқазық көрсеткісін көрсетіңіз</div><div class="ru">Показать выноску «Темірқазық»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Түнде — Темірқазық. Ол дерлік қозғалмайды және солтүстікті дәл көрсетеді, қателігі 2°-тан аз. Бүкіл жұлдызды аспан оның айналасында айналады. Астындағы сызық — «Астана Балет» театрына, яғни солтүстікке.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Ночью — по Полярной звезде (Темірқазық). Она почти неподвижна и точно указывает на север, погрешность менее 2°. Всё звёздное небо вращается вокруг неё. Пунктир вниз идёт к театру «Астана Балет», то есть на север.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">17</div><div class="h">#17</div><div class="t">Жетіқарақшы шөмішi</div><div class="tr">Ковш Большой Медведицы</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">«Кесінді салу» — 5 рет, немесе «Көрсету»</div><div class="ru">«Кесінді салу» — 5 раз, или «Көрсету»</div></li><li><div class="kk">«Айналдырып, жақыннан қарау» — шоқжұлдыз, сызықтар, сандар 1–5</div><div class="ru">«Айналдырып, жақыннан қарау» — созвездие, линии, цифры 1–5</div></li><li><div class="kk">Тінтуірді сүйреп аспанды айналдырыңыз; «Сабаққа оралу»</div><div class="ru">Тянуть мышью — вращать небо; «Сабаққа оралу»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Жетіқарақшының «шөмішінің» екі шеткі жұлдызы — Дубхе мен Мерак. Олардың арақашықтығына тең бес кесіндіні жоғары қарай саламыз. Бесінші кесіндінің соңында — Темірқазық. Жақыннан қарағанда шоқжұлдызды айналдырып, сызықтар мен сандарды анық көруге болады.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Две крайние звезды «ковша» — Дубхе и Мерак. Откладываем вверх пять отрезков, равных расстоянию между ними, — в конце пятого Полярная звезда. В режиме «Айналдырып, жақыннан қарау» созвездие можно крутить, линии и цифры видны чётко.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">18</div><div class="h">#18</div><div class="t">Ай бойынша бағдарлау</div><div class="tr">Ориентирование по Луне</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Жүгірткі 19:00 → 7:00</div><div class="ru">Ползунок 19:00 → 7:00</div></li><li><div class="kk">Немесе «Күн батқаннан таң атқанға дейін»</div><div class="ru">Или «Күн батқаннан таң атқанға дейін»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Бұлтты түнде Темірқазық көрінбесе, толған Айды қолданамыз. Ай Күнге қарама-қарсы орналасады: 19:00-де шығыста, 1:00-де оңтүстікте, 7:00-де батыста болады.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>В облачную ночь, когда не видно Полярной, используем полную Луну: она напротив Солнца — в 19:00 на востоке, в 1:00 на юге, в 7:00 на западе.</p></div>
+</div><div class="ch"><b>5-тарау · Жергілікті заттардың белгілері</b><span>Глава 5 · Признаки местных предметов</span></div><div class="card">
+<div class="num"><div class="n">19</div><div class="h">#19</div><div class="t">Жергілікті заттардың белгілері</div><div class="tr">Признаки местных предметов</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Төрт алаңды көрсетіңіз</div><div class="ru">Показать четыре поляны</div></li><li><div class="kk">Кез келген алаңды басып жақыннан қарауға болады</div><div class="ru">На любую поляну можно нажать и рассмотреть</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Компас та, жұлдыз да болмаса — жергілікті заттардың белгілері. Платформаның айналасында төрт алаң бар: қар мен тастар, ағаштар, құмырсқа илеуі және дала. Әр алаңнан оңтүстікті табамыз.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Нет ни компаса, ни звёзд — смотрим на признаки местных предметов. Вокруг платформы четыре поляны: снег и камни, деревья, муравейник и степь. На каждой найдём юг.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">20</div><div class="h">#20</div><div class="t">Қардың еруі және мүк</div><div class="tr">Таяние снега и мох</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілерді оқыңыз: мүк, қар, қар ерген жер</div><div class="ru">Прочитать выноски: мох, снег, проталина</div></li><li><div class="kk">«Оңтүстік» батырмасын таңдаңыз → жасыл көрсеткі</div><div class="ru">Выбрать «Оңтүстік» → зелёная стрелка и подписи</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Заттардың оңтүстік жағы күштірек қызады, сондықтан қар сол жақтан тезірек ериді — суретте оңтүстік жақта қара топырақ ашылып қалған. Ал мүк пен қына тастың солтүстік жағынан қалың өседі.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Южная сторона нагревается сильнее, поэтому снег там тает быстрее — на юге видна тёмная проталина. А мох и лишайник гуще растут на северной стороне камня.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">21</div><div class="h">#21</div><div class="t">Ағаштар бойынша</div><div class="tr">По деревьям</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілер: шайыр, күңгірт қабық</div><div class="ru">Выноски: смола, тёмная кора</div></li><li><div class="kk">«Оңтүстік» батырмасын таңдаңыз</div><div class="ru">Выбрать «Оңтүстік»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Қылқан жапырақты ағаш діңінің оңтүстік жартысында шайыр көбірек шығады. Қайың мен қарағайдың қабығы солтүстік жағынан күңгірттеу болады.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>У хвойного дерева смола сильнее выступает на южной половине ствола. Кора берёзы и сосны с северной стороны темнее, чем с южной.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">22</div><div class="h">#22</div><div class="t">Құмырсқа илеуі бойынша</div><div class="tr">По муравейнику</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілер: жайпақ беткей, тік беткей</div><div class="ru">Выноски: пологий склон, крутой склон</div></li><li><div class="kk">«Оңтүстік» батырмасын таңдаңыз</div><div class="ru">Выбрать «Оңтүстік»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Құмырсқалар илеуін ағаштың немесе бұтаның оңтүстік жағынан салады, ал илеудің оңтүстік беткейі солтүстік беткейінен жайпақтау болады. Құмырсқалар жайпақ беткейде жүр.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Муравьи строят жилище с южной стороны дерева или куста, а южный склон муравейника более пологий, чем северный. Муравьи ползут по пологому склону.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">23</div><div class="h">#23</div><div class="t">Далада бағдарлау</div><div class="tr">Ориентирование в степи</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Көрсеткілер: ін кіреберісі, аралар, латук, күнбағыс</div><div class="ru">Выноски: нора, пчёлы, латук, подсолнечник</div></li><li><div class="kk">Күнбағыс жүгірткісін жылжытыңыз: бас Күнмен бірге бұрылады</div><div class="ru">Двигать ползунок подсолнечника: головка поворачивается за Солнцем</div></li><li><div class="kk">«Оңтүстік» батырмасын таңдаңыз</div><div class="ru">Выбрать «Оңтүстік»</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Кемірушілер, мысалы саршұнақ, інінің кіреберісін оңтүстік жағынан жасайды. Дала аралары оңтүстікке қараған тастарды мекендейді. «Компас» өсімдігі — латук жапырағын қырымен солтүстік–оңтүстікке қаратады. Күнбағыс таңертең шығысқа, түсте оңтүстікке, кешке батысқа қарайды.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Грызуны, например суслик, делают вход в нору с южной стороны; степные пчёлы селятся на камнях, обращённых к югу. «Компасное» растение латук ставит листья ребром на север–юг. Подсолнечник утром смотрит на восток, в полдень на юг, вечером на запад.</p></div>
+</div><div class="card">
+<div class="num"><div class="n">24</div><div class="h">#24</div><div class="t">Жадынама</div><div class="tr">Памятка</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Кестені оқып, 2–3 сұрақ қойыңыз</div><div class="ru">Прочитать таблицу, задать 2–3 вопроса классу</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Қорытындылайық: белгі — тарап. Қар қай жақтан тезірек ериді? Шайыр қайда көбірек? Құмырсқа илеуінің қай беткейі жайпақ? (Оқушылардан сұраңыз.)</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Подведём итог: признак — сторона. С какой стороны снег тает быстрее? Где больше смолы? Какой склон муравейника пологий? (Спросите учеников.)</p></div>
+</div><div class="ch"><b>6-тарау · Өз орнын баяндау</b><span>Глава 6 · Доклад о местонахождении</span></div><div class="card">
+<div class="num"><div class="n">25</div><div class="h">#25</div><div class="t">Өз орнын баяндау</div><div class="tr">Доклад о местонахождении</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Оқулықтағы мысалды көрсетіңіз (113-бет)</div><div class="ru">Показать пример из учебника (стр. 113)</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Горизонт тараптарын анықтағаннан кейін өз орнымызды баяндаймыз: тікелей жанымызда тұрған затты және әр тараптағы бағдарларға дейінгі қашықтықты атаймыз. Мысалы: «Орманның шетінде тұрмын: солтүстікте 600 метр — оқшау тұрған ғимарат…»</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Определив стороны, докладываем место: называем предмет, у которого находимся, и расстояния до ориентиров по сторонам. Например: «Нахожусь на опушке леса: севернее 600 м — отдельно стоящее здание…»</p></div>
+</div><div class="card">
+<div class="num"><div class="n">26</div><div class="h">#26</div><div class="t">Баяндаманы құрастыр</div><div class="tr">Собери доклад</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Оқушылар әр тарапқа бағдарды таңдайды</div><div class="ru">Ученики выбирают ориентир для каждой стороны</div></li><li><div class="kk">Дұрыс болса — жасыл және қашықтық; қате болса — қызыл</div><div class="ru">Верно — зелёный и расстояние; неверно — красный</div></li><li><div class="kk">Төртеуін тапқан соң баяндама шығады — қатар оқыңыздар</div><div class="ru">Когда найдены все четыре — появится доклад, прочитайте вместе</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Енді өздеріңіз баяндаңыздар. Солтүстікте қай бағдар? Шығыста? Оңтүстікте? Батыста? Дұрыс таңдасақ, қашықтығы көрсетіледі. Баяндама дайын болғанда оқушыдан дауыстап оқуын сұраңыз.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Теперь докладываете вы. Какой ориентир на севере? На востоке? На юге? На западе? При верном выборе показывается расстояние. Когда доклад собран — пусть ученик прочитает его вслух.</p></div>
+</div><div class="ch"><b>7-тарау · Өзіңді тексер</b><span>Глава 7 · Проверь себя</span></div><div class="card">
+<div class="num"><div class="n">27</div><div class="h">#27</div><div class="t">Өзіңді тексер</div><div class="tr">Проверь себя</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">6 сұрақ: жауапты басыңыз → «Әрі қарай →»</div><div class="ru">6 вопросов: нажать ответ → «Әрі қарай →»</div></li><li><div class="kk">Қате болса дұрыс жауап жасыл болады</div><div class="ru">При ошибке верный ответ подсвечивается зелёным</div></li><li><div class="kk">Соңында нәтиже және оқулықтың 3 сұрағы</div><div class="ru">В конце результат и 3 вопроса из учебника</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Енді өзімізді тексереміз: алты сұрақ. Жауап таңдаймыз, қате болса дұрыс жауап жасылмен көрсетіледі. Соңында оқулықтың үш сұрағын талқылаймыз: бағдарлану деген не, бағдарға қандай талап қойылады, горизонт тараптары қалай анықталады.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Проверим себя: шесть вопросов. Выбираем ответ; если ошиблись — верный подсвечивается зелёным. В конце обсуждаем три вопроса из учебника: что значит ориентироваться, каким требованиям отвечает ориентир, как определить стороны горизонта.</p></div>
+</div><div class="ch"><b>Қорытынды · Завершение</b><span>финал</span></div><div class="card">
+<div class="num"><div class="n">★</div><div class="h">финал</div><div class="t">Қорытынды және үй тапсырмасы</div><div class="tr">Итог и домашнее задание</div></div>
+<div class="do"><div class="lab">Нені басу · Что нажать</div><ul><li><div class="kk">Экранды қара ету үшін B пернесі</div><div class="ru">Чёрный экран — клавиша B</div></li></ul></div>
+<div class="say kk"><div class="lab">Не айту · қазақша</div><p>Қорытынды: жергілікті жерде картасыз бағдарлаудың үш жолы бар — компас, аспан денелері және жергілікті заттардың белгілері. Үй тапсырмасы: «Жергілікті жерде картасыз бағдарлау тәсілдері» тақырыбына хабарлама дайындау (оқулық, 114-бет) және жергілікті белгілер бойынша тренировка жасау.</p></div>
+<div class="say ru"><div class="lab">Что сказать · по-русски</div><p>Итог: без карты ориентируются тремя способами — по компасу, небесным светилам и признакам местных предметов. Домашнее задание: подготовить сообщение «Способы ориентирования на местности без карты» (учебник, стр. 114) и потренироваться определять стороны по местным признакам.</p></div>
+</div></body></html>
