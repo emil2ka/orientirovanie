@@ -8,4 +8,3 @@ npm run dev            # порт 5330
 npm run build:offline  # один файл dist-offline/index.html
 ```
 
-Автор: Алимов Эмиль, ПО2601.
