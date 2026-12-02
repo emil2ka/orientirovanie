@@ -164,7 +164,7 @@ export function buildSteps(c) {
   add({
     ch: 1, kick: '2-тарау · Компас', title: 'Адрианов компасы', sub: '6.1-сурет',
     html: `<p>Әскери жағдайда горизонт тараптарын анықтау үшін көбіне <em>Адрианов компасы</em> қолданылады.</p><p>Компастың бөлшектерін бас: мушка, көздеу ойығы, тілше, тежегіш, лимб.</p>`,
-    shot: { pos: [4.6, 3.3, 2.8], tgt: [0, 0.7, 0], fov: 34 }, labels: 'none',
+    shot: { pos: [4.6, 3.3, 2.8], tgt: [0, 0.7, 0], fov: 34, portrait: { pos: [4.4, 5.4, 4.6], tgt: [0, 0.5, -0.4], fov: 34 } }, labels: 'none',
     setup() {
       dayDefault(); compass.setLid(100); compass.setHeading(0); compass.dyn.braked = false; compass.dyn.ang = 70; compass.dyn.target = 0
       const box = ui.note('Компастың бөлшегін бас.')
@@ -180,7 +180,7 @@ export function buildSteps(c) {
   add({
     ch: 1, kick: '2-тарау · Компас', title: 'Лимб: екі шкала', sub: '6.2-сурет',
     html: `<p>Бағыттың солтүстік бағыттан ауытқуының дәлдігін анықтау үшін екі шкаласы бар лимб қызмет етеді.</p>`,
-    shot: { pos: [0.3, 5.3, 2.5], tgt: [0, 0.3, -0.1], fov: 34 }, labels: 'none',
+    shot: { pos: [0.3, 5.3, 2.5], tgt: [0, 0.3, -0.1], fov: 34, portrait: { pos: [0.3, 6.6, 1.9], tgt: [0, 0.3, 0], fov: 36 } }, labels: 'none',
     setup() {
       dayDefault(); compass.setLid(100); compass.setHeading(0); compass.dyn.braked = false; compass.dyn.target = 0
       const info = ui.note('Шкаланы таңда.')
@@ -201,7 +201,7 @@ export function buildSteps(c) {
   add({
     ch: 1, kick: '2-тарау · Компас', title: 'Компаспен солтүстікті табамыз',
     html: `<ul><li>Көздеу құрылғысының мушкасын шкаланың нөлдік бөлігіне, компасты көлденең күйге қою.</li><li>Тілшенің тежегішін босатып, компасты оның солтүстік ұшы нөлдік санақпен сәйкес келетіндей бұру.</li><li>Компастың қалпын өзгертпей, көздеу ойығы мен мушка арқылы қарап, алыстағы бағдарды белгілеу — ол солтүстік бағытты көрсетеді.</li></ul>`,
-    shot: { pos: [8.8, 4.8, 2.2], tgt: [0, 0.8, -2.6], fov: 36 }, labels: 'none',
+    shot: { pos: [8.8, 4.8, 2.2], tgt: [0, 0.8, -2.6], fov: 36, portrait: { pos: [4.6, 5.8, 4.8], tgt: [0, 0.4, -1.2], fov: 36 } }, labels: 'none',
     setup() {
       dayDefault()
       const st = { stage: 0, aligned: false, len: 0 }

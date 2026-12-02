@@ -198,3 +198,96 @@ table.mem td:first-child { color: var(--olive); font-weight: 600; width: 40%; }
 #lines line.dip { stroke: #f4e9b0; stroke-width: 2.4; stroke-dasharray: none; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.7)); }
 #lines line.ext { stroke: #ffb86b; stroke-width: 3.2; stroke-dasharray: none; filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.7)); }
 #lines line.north { stroke: #ffd36b; stroke-width: 2; stroke-dasharray: 7 7; }
+
+/* ═════ телефон ═════ */
+html, body { height: 100%; height: 100dvh; overscroll-behavior: none; }
+#panel, #inspect { touch-action: pan-y; -webkit-overflow-scrolling: touch; }
+.tgl { all: unset; position: absolute; right: calc(var(--u) * 0.7); top: calc(var(--u) * 0.6); z-index: 2; width: calc(var(--u) * 2.4); height: calc(var(--u) * 2.4); border-radius: 50%; background: rgba(22, 33, 58, 0.9); color: #ece6bc; display: none; place-content: center; cursor: pointer; font-size: calc(var(--u) * 1.2); line-height: 1; }
+#panel.min .body, #panel.min .dots, #panel.min .sub, #panel.min .tip { display: none; }
+#panel.min .ctl { margin-top: calc(var(--u) * 0.5); }
+#panel.min { padding-top: calc(var(--u) * 0.9); padding-bottom: calc(var(--u) * 0.8); }
+#panel.min h2 { font-size: calc(var(--u) * 1.9); margin: calc(var(--u) * 0.1) 0 calc(var(--u) * 0.2); padding-right: calc(var(--u) * 3); }
+#panel.min .nav { margin-top: calc(var(--u) * 0.4); padding-top: calc(var(--u) * 0.5); }
+#panel.min .nav .btn:last-child { margin-left: auto; }
+#top .btns { gap: calc(var(--u) * 0.5); }
+
+@media (pointer: coarse) {
+  .btn, .opt { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+  .opt { justify-content: flex-start; }
+  .btn.sm { min-height: 40px; }
+  #rail button { min-height: 40px; display: flex; align-items: center; }
+  .ico { width: 40px; height: 40px; }
+  input[type=range] { height: 8px; }
+  input[type=range]::-webkit-slider-thumb { width: 28px; height: 28px; }
+  input[type=range]::-moz-range-thumb { width: 26px; height: 26px; }
+  .tgl { width: 36px; height: 36px; font-size: 16px; display: grid; }
+}
+
+/* вертикальный телефон */
+@media (max-aspect-ratio: 1/1) {
+  :root { --u: max(3.05vw, 9.6px); }
+  #top { top: calc(var(--u) * 1.2 + env(safe-area-inset-top)); left: calc(var(--u) * 1); right: calc(var(--u) * 1); gap: calc(var(--u) * 0.8); }
+  #top .plaque { font-size: calc(var(--u) * 0.82); padding: calc(var(--u) * 0.55) calc(var(--u) * 1.1); }
+  #top .line { display: none; }
+  #top .btns { margin-left: auto; }
+  #top .btns #b-timer { display: none; }
+  #panel, #inspect { left: calc(var(--u) * 1); right: calc(var(--u) * 1); width: auto; bottom: calc(var(--u) * 6.6 + env(safe-area-inset-bottom)); max-height: 40dvh; padding: calc(var(--u) * 1.1) calc(var(--u) * 1.3) calc(var(--u) * 0.9) calc(var(--u) * 3.4); }
+  #panel::before, #inspect::before { width: calc(var(--u) * 2.3); }
+  #panel h2, #inspect h2 { font-size: calc(var(--u) * 2.5); padding-right: calc(var(--u) * 3); }
+  #panel .body, #inspect .body { font-size: calc(var(--u) * 1.15); line-height: 1.45; }
+  #panel .quote { font-size: calc(var(--u) * 1.3); }
+  #panel .tip { display: none; }
+  #rail { bottom: calc(var(--u) * 1 + env(safe-area-inset-bottom)); max-width: 97vw; overflow-x: auto; scrollbar-width: none; }
+  #rail::-webkit-scrollbar { display: none; }
+  #rail button { padding: calc(var(--u) * 0.5) calc(var(--u) * 1); font-size: calc(var(--u) * 0.95); }
+  #rail button .t { display: none; }
+  #rail button.on .t { display: inline; }
+  #hint { bottom: calc(var(--u) * 6 + 44dvh); font-size: calc(var(--u) * 0.95); white-space: normal; width: 88vw; text-align: center; }
+  .co { font-size: calc(var(--u) * 1); padding: calc(var(--u) * 0.35) calc(var(--u) * 0.7); }
+  .lm .name { font-size: calc(var(--u) * 1.5); }
+  .lm .side { font-size: calc(var(--u) * 0.85); }
+  .lm .box { padding: calc(var(--u) * 0.4) calc(var(--u) * 0.8); }
+  .dirs { grid-template-columns: repeat(2, 1fr); }
+  .slot { grid-template-columns: 1fr; gap: calc(var(--u) * 0.3); }
+  .slot .opts { grid-template-columns: repeat(4, 1fr); }
+  .slot .opt { font-size: calc(var(--u) * 0.82); padding: calc(var(--u) * 0.4) calc(var(--u) * 0.2); min-height: 38px; justify-content: center; text-align: center; }
+  #intro { align-items: flex-end; padding: calc(var(--u) * 3) calc(var(--u) * 2.2) calc(var(--u) * 8); background: linear-gradient(0deg, rgba(8, 12, 22, 0.86), rgba(8, 12, 22, 0.1) 70%); }
+  #intro h1 { font-size: calc(var(--u) * 4.9); line-height: 1.02; }
+  #intro .tl { font-size: calc(var(--u) * 1.3); }
+  #intro .go .btn { font-size: calc(var(--u) * 1.4); padding: calc(var(--u) * 0.9) calc(var(--u) * 2.4); }
+  #intro .go span { display: none; }
+  .tgl { display: grid; }
+}
+
+/* горизонтальный телефон */
+@media (max-height: 520px) and (min-aspect-ratio: 1/1) {
+  :root { --u: 10.2px; }
+  #top { top: 8px; left: 12px; right: 12px; }
+  #top .ptitle, #top .line { display: none; }
+  #top .btns { margin-left: auto; }
+  #top .plaque { font-size: 9px; padding: 5px 10px; }
+  #panel, #inspect { left: 10px; bottom: 54px; width: min(44vw, 340px); max-height: calc(100dvh - 118px); padding: 10px 12px 9px 38px; }
+  #panel::before, #inspect::before { width: 26px; }
+  #panel h2, #inspect h2 { font-size: 21px; padding-right: 34px; }
+  #panel .body, #inspect .body { font-size: 12.5px; line-height: 1.42; }
+  #panel .quote { font-size: 14px; margin: 6px 0; }
+  #panel .tip { display: none; }
+  #rail { bottom: 8px; left: auto; right: 12px; transform: none; padding: 4px; max-width: 46vw; overflow-x: auto; scrollbar-width: none; }
+  #rail button { padding: 4px 9px; font-size: 11.5px; }
+  #rail button .t { display: none; }
+  #rail button.on .t { display: inline; }
+  #hint { bottom: 54px; font-size: 11.5px; }
+  .co { font-size: 11.5px; padding: 3px 8px; }
+  .lm .name { font-size: 14px; }
+  .lm .side { font-size: 8px; }
+  #intro { padding: 20px 28px; align-items: center; }
+  #intro h1 { font-size: 40px; }
+  #intro .tl { font-size: 13px; }
+  #intro .go { margin-top: 14px; }
+  #intro .go .btn { font-size: 14px; padding: 9px 22px; }
+  .tgl { display: grid; width: 28px; height: 28px; font-size: 14px; }
+  .slot { grid-template-columns: 1fr; gap: 3px; padding: 5px 0; }
+  .slot .opts { grid-template-columns: repeat(4, 1fr); }
+  .slot .opt { font-size: 10.5px; padding: 4px 2px; min-height: 34px; justify-content: center; text-align: center; }
+  .dirs { gap: 4px; }
+}

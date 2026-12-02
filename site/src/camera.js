@@ -13,7 +13,7 @@ export function createDirector(rc) {
 
   const shiftFor = shot => {
     if (shot.center) return { x: 0, y: 0 }
-    return layout.portrait ? { x: 0, y: 0.2 } : { x: 0.13, y: 0 }
+    return layout.portrait ? { x: 0, y: 0.17 } : layout.small ? { x: 0.19, y: 0 } : { x: 0.13, y: 0 }
   }
 
   window.addEventListener('pointermove', e => {
@@ -28,6 +28,7 @@ export function createDirector(rc) {
     setSway(v) { sway = v },
     busy() { return !!anim },
     goto(shot, { dur = 2.4, lift = 0, instant = false } = {}) {
+      if (layout.portrait && shot.portrait) shot = { ...shot, ...shot.portrait }
       const sh = shiftFor(shot)
       const to = { pos: new THREE.Vector3(...shot.pos), tgt: new THREE.Vector3(...shot.tgt), fov: shot.fov || 34, sx: sh.x, sy: sh.y }
       if (instant) {
@@ -80,13 +81,14 @@ export function createDirector(rc) {
         camera.position.addScaledVector(up, -mouse.ay * k * 0.5 + Math.sin(time * 0.23) * 0.03 * d * 0.1 * sway)
         camera.lookAt(cur.tgt)
       }
-      if (Math.abs(camera.fov - cur.fov) > 0.01) {
-        camera.fov = cur.fov
-      }
-      if (Math.abs(rc.view.shiftX - cur.sx) > 1e-4 || Math.abs(rc.view.shiftY - cur.sy) > 1e-4 || camera.userData.dirty !== cur.fov) {
+      const asp = camera.aspect
+      const k = asp < 1.05 ? Math.min(2.2, 1.05 / asp) : 1
+      const eff = k === 1 ? cur.fov : Math.min(88, (2 * Math.atan(Math.tan((cur.fov * Math.PI) / 360) * k) * 180) / Math.PI)
+      if (Math.abs(camera.fov - eff) > 0.01) camera.fov = eff
+      if (Math.abs(rc.view.shiftX - cur.sx) > 1e-4 || Math.abs(rc.view.shiftY - cur.sy) > 1e-4 || camera.userData.dirty !== eff) {
         rc.view.shiftX = cur.sx
         rc.view.shiftY = cur.sy
-        camera.userData.dirty = cur.fov
+        camera.userData.dirty = eff
         rc.applyView()
       }
     },

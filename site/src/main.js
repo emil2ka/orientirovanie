@@ -26,7 +26,9 @@ const params = new URLSearchParams(location.search)
 const FAST = params.has('fast')
 
 async function boot() {
+  const MOBILE = window.matchMedia('(pointer: coarse)').matches || Math.min(window.innerWidth, window.innerHeight) < 600
   const sky = createSky(scene)
+  if (MOBILE) sky.key.shadow.mapSize.set(1024, 1024)
   const table = await buildTable()
   scene.add(table.group)
 
@@ -234,7 +236,12 @@ async function boot() {
   steps.forEach((s, i) => { if (s.ch === 0 && Array.isArray(s.labels) && s.labels.length === 1) lmStep[s.labels[0]] = i })
 
   // ── качество: бюджет пикселей и редкое обновление теней, при лагах снижается само ───
-  const QL = [
+  const QL = MOBILE ? [
+    { budget: 1.5e6, every: 4, trees: true, bloom: true },
+    { budget: 1.1e6, every: 8, trees: false, bloom: false },
+    { budget: 0.8e6, every: 14, trees: false, bloom: false },
+    { budget: 0.6e6, every: 0, trees: false, bloom: false, shadows: false },
+  ] : [
     { budget: 3.0e6, every: 3, trees: true, bloom: true },
     { budget: 2.0e6, every: 6, trees: true, bloom: true },
     { budget: 1.3e6, every: 12, trees: false, bloom: false },
@@ -306,6 +313,8 @@ async function boot() {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {})
     else document.exitFullscreen?.()
   }
+  const tgl = document.getElementById('p-tgl')
+  tgl.addEventListener('click', () => { const m = ui.el.panel.classList.toggle('min'); tgl.textContent = m ? '▴' : '▾' })
   document.getElementById('b-full').addEventListener('click', toggleFull)
   document.getElementById('b-help').addEventListener('click', () => ui.el.help.classList.toggle('on'))
   const toggleTimer = () => {
@@ -375,9 +384,14 @@ async function boot() {
     return null
   }
   const lastClick = { x: 0, y: 0 }
+  const touches = new Map()
+  let pinchLast = 0
+  const pinchDist = () => { const p = [...touches.values()]; return p.length === 2 ? Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) : 0 }
   const groundBearing = () => (ray.ray.intersectPlane(plane, tmp) ? deg(Math.atan2(tmp.x, -tmp.z)) : null)
   canvas.addEventListener('pointerdown', e => {
     if (introActive) return
+    touches.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    if (touches.size === 2) { down = null; pinchLast = pinchDist(); return }
     setNdc(e)
     lastClick.x = e.clientX; lastClick.y = e.clientY
     down = { x: e.clientX, y: e.clientY, px: e.clientX, py: e.clientY, moved: false, mode: 'click' }
@@ -402,6 +416,13 @@ async function boot() {
     }
   })
   canvas.addEventListener('pointermove', e => {
+    if (touches.has(e.pointerId)) touches.set(e.pointerId, { x: e.clientX, y: e.clientY })
+    if (touches.size === 2) {
+      const d = pinchDist()
+      if (insp.active && pinchLast) insp.wheel(-(d - pinchLast) * 2.6)
+      pinchLast = d
+      return
+    }
     setNdc(e)
     if (down) {
       if (Math.hypot(e.clientX - down.x, e.clientY - down.y) > 5) down.moved = true
@@ -420,6 +441,8 @@ async function boot() {
     canvas.style.cursor = c.drag.enabled && hitCompass() ? 'grab' : hitTarget() ? 'pointer' : ''
   })
   const endDrag = e => {
+    touches.delete(e.pointerId)
+    if (touches.size < 2) pinchLast = 0
     if (down && down.mode === 'click' && !down.moved && !insp.active && !introActive) {
       setNdc(e)
       const id = hitTarget()
@@ -429,14 +452,17 @@ async function boot() {
     down = null
   }
   canvas.addEventListener('pointerup', endDrag)
-  canvas.addEventListener('pointercancel', () => { dragging = false; down = null })
+  canvas.addEventListener('pointercancel', e => { touches.delete(e.pointerId); pinchLast = 0; dragging = false; down = null })
   canvas.addEventListener('wheel', e => { if (insp.active) { e.preventDefault(); insp.wheel(e.deltaY) } }, { passive: false })
 
   // ── кадр ────────────────────────────────────────────────────────────────
   applyQ()
-  window.addEventListener('resize', () => { cam.layout.portrait = window.innerWidth / window.innerHeight < 1; setPx(); shadowKick() })
-  cam.layout.portrait = window.innerWidth / window.innerHeight < 1
-
+  const setLayout = () => {
+    cam.layout.portrait = window.innerWidth / window.innerHeight < 1
+    cam.layout.small = !cam.layout.portrait && window.innerHeight < 520
+  }
+  setLayout()
+  window.addEventListener('resize', () => { setLayout(); setPx(); shadowKick() })
   cam.goto({ pos: [66, 34, 80], tgt: [0, 2, -4], fov: 40, center: true }, { instant: true })
   atmo.setDirect({ sunAlt: 18, sunAz: 240 })
   atmo.dayAt(17, 0.01)
@@ -464,6 +490,7 @@ async function boot() {
       }
     }
     for (const it of items) {
+      it.x = clamp(it.x, it.w / 2 + 6, W - it.w / 2 - 6)
       it.el.style.transform = `translate(${it.x.toFixed(1)}px, ${it.y.toFixed(1)}px) translate(-50%, -100%)`
       it.el.style.visibility = it.behind ? 'hidden' : 'visible'
     }
